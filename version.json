@@ -1,10 +1,9 @@
-
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/joksan90/update/main/VYRONIXTV.apk",
-  "sha256": "ceb24ff5405d623953beda15a1beeec6626a6a9e0de305ca3418c68db803d04e",
-  "minSupportedVersionCode": 9,
+  "sha256": "5f09e75c810d2617d4c0054a39142d3c0b96b24684c8d0a4930d715e163bd7c6",
+  "minSupportedVersionCode": 10,
   "forceUpdate": true,
-  "releaseNotes": "VYRONIX TV 1.8: corrección del PIN +18, protección de Trillium y Ginger.2 y mejora del cambio de canales."
+  "releaseNotes": "Actualización oficial VYRONIX TV 1.9. Ahora la aplicación incluye soporte completo para idioma Inglés y Español, adaptándose automáticamente a las preferencias de tu perfil."
 }
